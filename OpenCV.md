@@ -11,7 +11,30 @@ Die wird in unserem Projekt über die OpenCVLoader Klasse erledigt.
 Ist die OpenCV Library bereits auf dem System installiert, bzw. findet Java die Library im Verzeichnis, in dem normalerweise Librarys abgespeichert werden,
 so wird sie mit dem Aufruf **System.loadLibrary(Core.NATIVE_LIBRARY_NAME)** geladen.
 Um unsere Anwendung unabhängiger von Dependencies zu machen, gibt es als Fallback aber auch die Möglichkeit explizit den Pfad zur Library anzugeben und mit
-**System.load([LibraryPfad])** zu laden. Dazu wird das Betriebssystem des Hostsystems erkannt und die entsprechende Library von den Ressources ins Home Verzeichnis in den Ordner **.fotostudio** kopiert und von dort geladen.
+**System.load([LibraryPfad])** zu laden. 
+
+~~Dazu wird das Betriebssystem des Hostsystems erkannt und die entsprechende Library von den Ressources ins Home Verzeichnis in den Ordner **.fotostudio** kopiert und von dort geladen.~~
+
+It is possilble, that the OpenCV library must be compiled for every different hardware architecture. It is now loaded from the directory **opencv-3.2.0** in the home directory and must be compiled using the instructions below:
+
+## Compilation Instructions for OpenCV Library
+Prerequisite: 
+Cmake, ant, gcc, ffmpeg, gphoto2 installed
+JAVA_HOME variable set
+
+1. Download OpenCV Version 3.2.0 Zip File
+2. Unzip in Home Directory
+3. In terminal go to opencv 3.2.0 directory
+4. mkdir build
+5. cd build
+6. cmake -DBUILD_SHARED_LIBS=OFF ..
+7. make -j4
+8. sudo make install
+
+
+https://docs.opencv.org/trunk/d7/d9f/tutorial_linux_install.html
+https://thelazydev.net/blog/post/opencv-with-java-1-installation-on-linux
+
 
 ## Verwendung der OpenCV Library
 
