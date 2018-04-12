@@ -5,18 +5,18 @@
 * [Database Structure and Access](https://github.com/wurmf/OpenBooth/wiki/database-structure-access)
 
 ## Hardware
-* [Triggers](Trigger.md)
+* [Triggers](https://github.com/wurmf/OpenBooth/wiki/Trigger)
 
 ## Tutorials
 
-* [Maven und Spring Framework](maven-spring.md)
-* [Wiki - How-To](wiki-howto.md)
-* [Libraries](libraries.md)
-* [Codedokumentation](code-doc.md)
-* [Git - Versioning](git-versioning.md)
-* [Logger Statements](logging.md)
-* [Testing](testing.md)
-* [Error Cases](error-cases.md)
+* [Maven und Spring Framework](https://github.com/wurmf/OpenBooth/wiki/maven-spring)
+* [Wiki - How-To](https://github.com/wurmf/OpenBooth/wiki/wiki-howto)
+* [Libraries](https://github.com/wurmf/OpenBooth/wiki/Libraries)
+* [Codedokumentation](https://github.com/wurmf/OpenBooth/wiki/code-doc)
+* [Git - Versioning](https://github.com/wurmf/OpenBooth/wiki/git-versioning)
+* [Logger Statements](https://github.com/wurmf/OpenBooth/wiki/Logging)
+* [Testing](https://github.com/wurmf/OpenBooth/wiki/Testing)
+* [Error Cases](https://github.com/wurmf/OpenBooth/wiki/error-cases)
 
 
 ## Links
