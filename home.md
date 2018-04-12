@@ -2,7 +2,7 @@
 
 ## Program Documentation
 
-* [Database Structure and Access](database-structure-access.md)
+* [Database Structure and Access](https://github.com/wurmf/OpenBooth/wiki/database-structure-access)
 
 ## Hardware
 * [Triggers](Trigger.md)
