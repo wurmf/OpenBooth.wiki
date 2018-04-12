@@ -1,4 +1,4 @@
 # Verwendete Libraries
 
-* [OpenCV](opencv.md)
-* [LibGPhoto2](libgphoto2.md)
+* [OpenCV](https://github.com/wurmf/OpenBooth/wiki/OpenCV)
+* [LibGPhoto2](https://github.com/wurmf/OpenBooth/wiki/LibGPhoto2)
