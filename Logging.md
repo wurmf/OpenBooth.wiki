@@ -4,7 +4,7 @@
 
 ### Wo?
 
-Error-Messages werden immer in der Klasse geschrieben in der die Exception zum ersten mal auftritt, also werden zum Beispiel in der Service-Schicht keine PersistenceExceptions geloggt, da diese schon in der Persistence-Schicht geloggt wurden. In der Service-Schicht wird eine PersistenceException nur in eine ServiceException gewrappt und weiter zur GUI geworfen: `catch(PersistenceException e)` -> `throw new ServiceException(e)`
+Error-Messages werden immer in der Klasse geschrieben in der die Exception zum ersten mal auftritt und in eine neue Exception gekapselt. Das Loggen passiert in der Schicht, die die Exception endgültig handeln kann, was meistens die GUI-Schicht ist. In der Service-Schicht wird eine PersistenceException nur in eine ServiceException gewrappt und weiter zur GUI geworfen: `catch(PersistenceException e)` -> `throw new ServiceException(e)`
 
 ### Wie?
 
