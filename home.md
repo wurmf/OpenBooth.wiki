@@ -9,6 +9,7 @@
 
 ## Tutorials
 
+* [Build & run the application](https://github.com/wurmf/OpenBooth/wiki/Build-&-Run)
 * [Maven und Spring Framework](https://github.com/wurmf/OpenBooth/wiki/maven-spring)
 * [Wiki - How-To](https://github.com/wurmf/OpenBooth/wiki/wiki-howto)
 * [Libraries](https://github.com/wurmf/OpenBooth/wiki/Libraries)
