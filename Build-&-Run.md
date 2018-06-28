@@ -19,7 +19,6 @@ The command `mvn package` will compile the project, run all tests and pack a JAR
 
 * Ubuntu or Fedora in a reasonably current version (other Linux Distributions will probably work)
 * gPhoto 2 installed
-* OpenCV installed
 
 Command: `java -jar OpenBooth-VERSION.jar`
 
