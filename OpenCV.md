@@ -1,3 +1,6 @@
+# OPENCV NO LONGER NECESSARY
+**OpenCV-binaries are now included via maven-dependencies and packaged in the jar-file at build time. This means that the library no longer has to be installed manually for the software to be executable.**
+
 # OpenCV
 
 ## Library laden
