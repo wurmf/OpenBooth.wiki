@@ -21,5 +21,5 @@ The `SimCameraHandler` could be easily extended to simulate multiple cameras, as
 
 The `SimCameraThread` represents one simulated camera and is responsible for simulating the preview and shot images. This is done by loading a predefined image from the resource package.
 
-The switch between the real camera handler and the simulated camera handler is done by using **Spring Profiles**, which enable the user to specify at runtime, which implementation of the `CameraHandler` interface should be used. 
-
+The switch between the real camera handler and the simulated camera handler is done by using **Spring Profiles**, which enable the user to specify at runtime, which implementation of the `CameraHandler` interface should be used. The `SimCameraHandler` is used when the *"simulated_camera"* profile is active and the `CameraHandlerImpl` is used when the *"simulated_camera"* profile is not active using `@Profile("simulated_camera")` and `@Profile("!simulated_camera")` respectively.
+More information about Spring Profiles and how they can be used or activated can be found in the [Spring Documentation](https://docs.spring.io/spring/docs/4.3.18.RELEASE/spring-framework-reference/htmlsingle/#beans-definition-profiles-java)
