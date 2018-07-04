@@ -47,6 +47,6 @@ Die libgphoto2- Library wird verwendet, um vom PC auf die Kameras zuzugreifen. D
 |Pointer|getPortInfo(int index)|Gibt einen **Pointer** auf den Porteintrag zu dem angegebenen Index.|
 
 ## Links
-This is the library we use: https://github.com/mvysny/gphoto2-java
+This is the library we use: https://github.com/mvysny/gphoto2-java 
 This is another library, we could use: https://angryelectron.com/projects/libgphoto2-jna/
 
