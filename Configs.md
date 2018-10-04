@@ -5,4 +5,4 @@ If this file exists the properties in this configuration file are loaded and use
 
 If the file does not exist, the configuration file is created and filled with the default values specified in the default.properties file in the resources folder. 
 
-The default folder for the images `~/openbooth_images`, which will be created if it does not exist.
+The default folder for the images is `~/openbooth_images`, which will be created if it does not exist.
