@@ -1,11 +1,6 @@
 All issues should reference a feature mentioned in this backlog.
 Features should have a small description.
 
-## Planned Features
-- Filters
-- Logo
-- Greenscreen
-
 ## Error Handling
 A global strategy for error handling should be implemented, which catches `IllegalArgumentException` and `NullpointerException` so the application doesn't crash immediately after such an exception.
 - [#49 - Default exception handler](https://github.com/wurmf/OpenBooth/issues/49)
@@ -47,3 +42,9 @@ All photos taken by the OpenBooth application should be uploaded to a webserver 
 
 ## Documentation
 - [#62 - Documentation for software architecture](https://github.com/wurmf/OpenBooth/issues/64)
+
+
+## Planned Features
+- Filters
+- Logo
+- Greenscreen
