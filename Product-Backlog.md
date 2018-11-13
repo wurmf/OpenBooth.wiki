@@ -18,6 +18,7 @@ The application should support various features of DSLR cameras. Most important:
 - [#7 - Camera settings](https://github.com/wurmf/OpenBooth/issues/7)
 - [#45 - Logs in camera package](https://github.com/wurmf/OpenBooth/issues/45)
 - [#43 - Include libgphoto2 library](https://github.com/wurmf/OpenBooth/issues/43)
+- [#44 - Red Picture Bug](https://github.com/wurmf/OpenBooth/issues/44)
 
 ## Triggering
 The application could allow to trigger a shot in multiple ways: presentation dongle, smartphone, touchscreen, speech recognition, gestures, etc.
