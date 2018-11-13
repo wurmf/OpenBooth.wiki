@@ -38,7 +38,6 @@ All photos taken by the OpenBooth application should be uploaded to a webserver 
 
 ## Clean Wiki & Repository
 - [#65 - Clean up wiki](https://github.com/wurmf/OpenBooth/issues/65) 
-- [#62 - Clean up branches](https://github.com/wurmf/OpenBooth/issues/62)
 
 ## Documentation
 - [#62 - Documentation for software architecture](https://github.com/wurmf/OpenBooth/issues/64)
