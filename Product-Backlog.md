@@ -20,6 +20,14 @@ The application should support various features of DSLR cameras. Most important:
 - [#43 - Include libgphoto2 library](https://github.com/wurmf/OpenBooth/issues/43)
 - [#44 - Red Picture Bug](https://github.com/wurmf/OpenBooth/issues/44)
 
+## KeyValueStore
+The KeyValueStore is responsible for storing all persistent properties which are used in the application
+- [#55 - Tests for KeyValueStore](https://github.com/wurmf/OpenBooth/issues/55)
+
+## StorageHandler
+The StorageHandler is responsible for managing all folders in the OpenBooth home directory
+- [#56 - Test for StorageHandler](https://github.com/wurmf/OpenBooth/issues/56) 
+
 ## Triggering
 The application could allow to trigger a shot in multiple ways: presentation dongle, smartphone, touchscreen, speech recognition, gestures, etc.
 - [#58 - Triggering with presentation dongle](https://github.com/wurmf/OpenBooth/issues/58)
@@ -34,5 +42,3 @@ All photos taken by the OpenBooth application should be uploaded to a webserver 
 
 ## Documentation & Testing
 - [#62 - Documentation for software architecture](https://github.com/wurmf/OpenBooth/issues/64)
-- [#56 - Test for StorageHandler](https://github.com/wurmf/OpenBooth/issues/56) 
-- [#55 - Tests for KeyValueStore](https://github.com/wurmf/OpenBooth/issues/55)
