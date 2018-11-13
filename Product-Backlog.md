@@ -1,6 +1,9 @@
 All issues should reference a feature mentioned in this backlog.
 Features should have a small description.
 
+## Config UI
+It should be possible to edit the config files in the user interface. Maybe it is even possible to construct this view dynamically.
+
 ## Error Handling
 A global strategy for error handling should be implemented, which catches `IllegalArgumentException` and `NullpointerException` so the application doesn't crash immediately after such an exception.
 - [#49 - Default exception handler](https://github.com/wurmf/OpenBooth/issues/49)
