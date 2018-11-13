@@ -1,7 +1,12 @@
-# Product Backlog
-
 All issues should reference a feature mentioned in this backlog.
 Features should have a small description.
+
+## Camera support
+The application should support various features of DSLR cameras. Most important: Taking shots and previews. Setting properties of the cameras (lightning, auto focus, burst mode etc.) could also be supported.
+- [#57 - General dslr support](https://github.com/wurmf/OpenBooth/issues/57)
+- [#46 - Burst mode](https://github.com/wurmf/OpenBooth/issues/46)
+- [#7 - Camera settings](https://github.com/wurmf/OpenBooth/issues/7)
+- [#45 - Logs in camera package](https://github.com/wurmf/OpenBooth/issues/45)
 
 ## Triggering
 The application could allow to trigger a shot in multiple ways: presentation dongle, smartphone, touchscreen, speech recognition, gestures, etc.
