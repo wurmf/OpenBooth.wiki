@@ -13,7 +13,8 @@ There are several ways to improve the UI including a loading screen when a photo
 
 ## Camera support
 The application should support various features of DSLR cameras. Most important: Taking shots and previews. Setting properties of the cameras (lightning, auto focus, burst mode etc.) could also be supported.
-- [#57 - General dslr support](https://github.com/wurmf/OpenBooth/issues/57)
+- [#57 - ImageProducer for real camera](https://github.com/wurmf/OpenBooth/issues/57)
+- [#67 - Refactor camera package](https://github.com/wurmf/OpenBooth/issues/67)
 - [#46 - Burst mode](https://github.com/wurmf/OpenBooth/issues/46)
 - [#7 - Camera settings](https://github.com/wurmf/OpenBooth/issues/7)
 - [#45 - Logs in camera package](https://github.com/wurmf/OpenBooth/issues/45)
