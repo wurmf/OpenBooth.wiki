@@ -31,7 +31,6 @@ The StorageHandler is responsible for managing all folders in the OpenBooth home
 
 ## Triggering
 The application could allow to trigger a shot in multiple ways: presentation dongle, smartphone, touchscreen, speech recognition, gestures, etc.
-- [#58 - Triggering with presentation dongle](https://github.com/wurmf/OpenBooth/issues/58)
 
 ## Image Upload
 All photos taken by the OpenBooth application should be uploaded to a webserver to allow remote access.
