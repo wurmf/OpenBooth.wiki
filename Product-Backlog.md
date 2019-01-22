@@ -27,7 +27,6 @@ The KeyValueStore is responsible for storing all persistent properties which are
 
 ## StorageHandler
 The StorageHandler is responsible for managing all folders in the OpenBooth home directory
-- [#56 - Test for StorageHandler](https://github.com/wurmf/OpenBooth/issues/56) 
 
 ## Triggering
 The application could allow to trigger a shot in multiple ways: presentation dongle, smartphone, touchscreen, speech recognition, gestures, etc.
